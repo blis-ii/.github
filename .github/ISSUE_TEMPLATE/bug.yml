@@ -1,0 +1,16 @@
+name: 🐛 Bug
+description: Algo não está funcionando
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu?
+      description: O que você esperava que acontecesse e o que aconteceu de fato
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como reproduzir
+      placeholder: "1. ...\n2. ..."

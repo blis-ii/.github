@@ -1,0 +1,16 @@
+name: ✨ Funcionalidade / Caso de uso
+description: Proponha uma funcionalidade ou um caso de uso jurídico
+labels: [enhancement]
+body:
+  - type: textarea
+    id: who
+    attributes:
+      label: Quem usa e em qual tarefa?
+      placeholder: "Advogada do jurídico interno revisando um contrato de fornecedor..."
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Como saber se a resposta está certa?
+      description: Quais fontes precisam ser citadas e qual é o critério de aceite
