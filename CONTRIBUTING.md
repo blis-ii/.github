@@ -2,6 +2,8 @@
 
 Obrigado por contribuir com o **BLIS II**! Este guia vale para todos os repositórios da organização.
 
+As convenções detalhadas (nomes de repositório e branch, formato de commit e PR, proteção da `main`, CI/CD e segurança) estão em [docs/convencoes-github.md](docs/convencoes-github.md).
+
 ## Fluxo de trabalho
 
 1. **Abra ou pegue uma issue.** Toda mudança começa com uma issue, mesmo que pequena.
